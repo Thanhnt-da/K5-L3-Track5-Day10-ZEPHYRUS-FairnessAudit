@@ -8,24 +8,24 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 | Vai | Thước đo | Lý do |
 |---|---|---|
-| Ứng viên ở tỉnh lân cận | … | … |
-| Trưởng phòng tuyển dụng | … | … |
-| Pháp chế | … | … |
-| Giám đốc vận hành | … | … |
+| Ứng viên ở tỉnh lân cận |EO (TPR)|Họ chịu thiệt khi bị từ chối dù đủ điều kiện |
+| Trưởng phòng tuyển dụng | 	DI | Cần đảm bảo tỷ lệ duyệt không chênh quá 4/5|
+| Pháp chế | 	DI + EOdds | 	Tuân thủ quy định, tránh rủi ro pháp lý |
+| Giám đốc vận hành | PP | 	Độ chính xác duyệt: người được duyệt có thực sự đủ ĐK |
 
 ## 1 · Giao thoa
 
-- Ô thấp nhất ở v2: …
-- Impact ratio ô đó: …
-- Ô bị loại vì dưới 2% và tỷ lệ duyệt của ô ở v1: …
-- Khoảng tin cậy của ô thấp nhất ở v2 có đủ để kết luận bất lợi không, vì sao: …
+- Ô thấp nhất ở v2: Nữ × NOI_THANH (n=55)
+- Impact ratio ô đó: 0.72
+- Ô bị loại vì dưới 2% và tỷ lệ duyệt của ô ở v1: Nữ × TINH_LAN_CAN, 1.9%, tỷ lệ duyệt 0.32
+- Khoảng tin cậy của ô thấp nhất ở v2 có đủ để kết luận bất lợi không, vì sao: chưa đủ. KTC 95% của ô là [0.45, 1.06], chứa 0.8, nên chưa đủ bằng chứng kết luận bất lợi, nhưng cũng không được báo là "đạt": cần thêm dữ liệu cho ô nữ ở nội thành và theo dõi ở lần kiểm định sau. Ở v1 ô thấp nhất là Nam × TINH_LAN_CAN, impact ratio 0.45, KTC [0.34, 0.57] nằm hẳn dưới 0.8; v2 đã gỡ được chênh này.
 
 ## 2 · Rashomon
 
-- Số mô hình trong tập Rashomon: …
-- Số hồ sơ bị lật: …
-- Dải DI giới trong tập: …
-- Nếu là pháp chế, nhóm nói gì với câu "mô hình tốt nhất buộc phải như vậy": …
+- Số mô hình trong tập Rashomon: 7
+- Số hồ sơ bị lật: 115
+- Dải DI giới trong tập: 0.92 - 1.00
+- Nếu là pháp chế, nhóm nói gì với câu "mô hình tốt nhất buộc phải như vậy": Câu đó không đứng vững. Bảy mô hình có độ chính xác cách mô hình tốt nhất (0.713) không quá 1 điểm %, nhưng DI giới dao động từ 0.92 đến 1.00 và DI khu vực từ 0.96 đến 0.98; mô hình ít phân biệt nhất theo khu vực (hạt 15, độ chính xác 0.704) gần như không mất độ chính xác. Nghĩa là có lựa chọn ít phân biệt hơn mà không phải trả giá đáng kể, và việc chọn mô hình nào là quyết định của con người. Đồng thời 115/977 hồ sơ (11.8%) đổi kết quả tùy mô hình được chọn, nên kết quả với từng ứng viên có phần tùy tiện và cần có người xem xét lại.
 
 ## 3 · Đường khiếu nại
 
