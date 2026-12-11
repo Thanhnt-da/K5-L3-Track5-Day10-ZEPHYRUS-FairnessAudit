@@ -43,8 +43,9 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Điều học được: sửa được một chỉ số không có nghĩa là mô hình đã công bằng. Bỏ biến làm DI khu_vuc tăng từ 0.47 lên 0.99, nhưng PP theo khu vực xấu đi từ 0.01 lên 0.21 và EO theo tuổi từ 0.03 lên 0.16, vì nhãn là quyết định cũ của nhân viên tuyển dụng. Phải chọn chỉ số trước khi xem số và ghi cả chỉ số xấu đi.
 ### @aialphaproduct
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Tính tay chu trình 2 (DI = 1.0, TPR Nam 1.00 vs Nữ 0.63), phân tích giao thoa (Nam × TINH_LAN_CAN impact ratio 0.45), tính Rashomon set (6/20 mô hình, 160 hồ sơ bị lật quyết định), viết thẻ vai Mục 0 tra-loi.md.
+- Điều học được: Cùng một mô hình vừa đạt demographic parity vừa vi phạm equal opportunity -- không có thước đo công bằng nào đúng hoàn toàn khi base rate giữa hai nhóm khác nhau.
+  
 ### @dungtran16042003-afk
 
 - Việc đã làm: viết thư từ chối cho hồ sơ H01232 (`ngay-10/thu-tu-choi.md`): hai lý do bằng lời thường, không số, không nhắc nơi ở; lý do thật lớn nhất là khu vực sống (TINH_LAN_CAN, −0.84) nên ghi vào dòng cho Ủy ban. Chạy Phần B mục 3–4: đường khiếu nại (TINH_LAN_CAN phải thêm 13.42 điểm ở v1, còn 9.94 ở v2) và thiếu nhân khẩu học (DI nằm trong [0.82, 1.00]); mục 6: kiểm định LLM lọc CV (đổi danh tính lật 2/40 CV, gọi lại y hệt cũng lật 2/40 CV). Ghi vào `tra-loi.md` và đẩy các file `ket-qua/` tương ứng.
