@@ -8,24 +8,24 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 | Vai | Thước đo | Lý do |
 |---|---|---|
-| Ứng viên ở tỉnh lân cận | … | … |
-| Trưởng phòng tuyển dụng | … | … |
-| Pháp chế | … | … |
-| Giám đốc vận hành | … | … |
+| Ứng viên ở tỉnh lân cận |EO (TPR)|Họ chịu thiệt khi bị từ chối dù đủ điều kiện |
+| Trưởng phòng tuyển dụng | 	DI | Cần đảm bảo tỷ lệ duyệt không chênh quá 4/5|
+| Pháp chế | 	DI + EOdds | 	Tuân thủ quy định, tránh rủi ro pháp lý |
+| Giám đốc vận hành | PP | 	Độ chính xác duyệt: người được duyệt có thực sự đủ ĐK |
 
 ## 1 · Giao thoa
 
-- Ô thấp nhất ở v2: …
-- Impact ratio ô đó: …
-- Ô bị loại vì dưới 2% và tỷ lệ duyệt của ô ở v1: …
-- Khoảng tin cậy của ô thấp nhất ở v2 có đủ để kết luận bất lợi không, vì sao: …
+- Ô thấp nhất ở v2: Nam × TINH_LAN_CAN
+- Impact ratio ô đó:  0.45
+- Ô bị loại vì dưới 2% và tỷ lệ duyệt của ô ở v1: Nữ × TINH_LAN_CAN, 1.9%, tỷ lệ duyệt 0.32
+- Khoảng tin cậy của ô thấp nhất ở v2 có đủ để kết luận bất lợi không, vì sao: đủ để kết luận vì KTC [0.34, 0.57] toàn bộ nằm dưới 0.8 
 
 ## 2 · Rashomon
 
-- Số mô hình trong tập Rashomon: …
-- Số hồ sơ bị lật: …
-- Dải DI giới trong tập: …
-- Nếu là pháp chế, nhóm nói gì với câu "mô hình tốt nhất buộc phải như vậy": …
+- Số mô hình trong tập Rashomon: 6
+- Số hồ sơ bị lật: 160
+- Dải DI giới trong tập: 0.73 - 0.90
+- Nếu là pháp chế, nhóm nói gì với câu "mô hình tốt nhất buộc phải như vậy": Trong tập có mô hình DI khu vực 0.64 với độ chính xác 0.721 — tồn tại less discriminatory alternative, câu "buộc phải như vậy" không đứng vững
 
 ## 3 · Đường khiếu nại
 
