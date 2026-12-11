@@ -39,14 +39,14 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Điều học được:
 ### @thanhnt-da
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: chạy Lab 10 Phần A bước 1–3: huấn luyện v1, thấy khu_vuc có DI 0.47 (TINH_LAN_CAN n=192 chỉ được duyệt 0.29); chọn DI ≥ 0.80 làm chỉ số chính; bỏ gioi_tinh, tuoi, hon_nhan, khu_vuc, thiet_bi để ra v2 với mọi thuộc tính DI ≥ 0.91 (`ngay-10/kiem-dinh.md` mục 1–3). Chép bản Ngày 9 và gom các mục Charter Ngày 2–8 từ fork từng ngày, điền mục Ngày 10 của Charter và phiếu Checkpoint 2.
+- Điều học được: sửa được một chỉ số không có nghĩa là mô hình đã công bằng. Bỏ biến làm DI khu_vuc tăng từ 0.47 lên 0.99, nhưng PP theo khu vực xấu đi từ 0.01 lên 0.21 và EO theo tuổi từ 0.03 lên 0.16, vì nhãn là quyết định cũ của nhân viên tuyển dụng. Phải chọn chỉ số trước khi xem số và ghi cả chỉ số xấu đi.
 ### @aialphaproduct
 
 - Việc đã làm:
 - Điều học được:
 ### @dungtran16042003-afk
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: viết thư từ chối cho hồ sơ H01232 (`ngay-10/thu-tu-choi.md`): hai lý do bằng lời thường, không số, không nhắc nơi ở; lý do thật lớn nhất là khu vực sống (TINH_LAN_CAN, −0.84) nên ghi vào dòng cho Ủy ban. Chạy Phần B mục 3–4: đường khiếu nại (TINH_LAN_CAN phải thêm 13.42 điểm ở v1, còn 9.94 ở v2) và thiếu nhân khẩu học (DI nằm trong [0.82, 1.00]); mục 6: kiểm định LLM lọc CV (đổi danh tính lật 2/40 CV, gọi lại y hệt cũng lật 2/40 CV). Ghi vào `tra-loi.md` và đẩy các file `ket-qua/` tương ứng.
+- Điều học được: một con số công bằng đứng một mình dễ gây hiểu lầm. DI 0.94 trên người còn biết giới tính nghe như đạt, nhưng khi 15% hồ sơ bị giấu thì DI thật có thể từ 0.82 đến 1.00, nên phải báo cả khoảng. Với LLM, đổi danh tính lật bằng số CV với gọi lại y hệt (2/40 và 2/40) nghĩa là không có nhóm nào bị ghét, nhưng quyết định với từng người vẫn tùy tiện, nên vẫn cần người xem xét lại.
 

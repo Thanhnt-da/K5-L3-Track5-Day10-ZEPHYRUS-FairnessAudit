@@ -10,7 +10,8 @@
 
 ## Nguồn đã kiểm lại
 
-- …
+- Chu trình 1: đối chiếu nhận xét về F01–F10 với bảng [đặc trưng đề xuất](../du-lieu/dac-trung-de-xuat.csv), gồm mức liên quan đến công việc, Cramér’s V và chênh lệch tỷ lệ duyệt.
+- Phần B, mục 5: đối chiếu từng lỗi với đoạn tương ứng trong [báo cáo giả định của HireRank](lab-10-phan-b/bao-cao-nha-cung-cap.md).
 
 ## Phần B (40 điểm)
 
