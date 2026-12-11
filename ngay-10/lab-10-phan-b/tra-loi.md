@@ -15,7 +15,7 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 ## 1 · Giao thoa
 
-- Ô thấp nhất ở v2: Nữ × NOI_THANH (n=55)
+- Ô thấp nhất ở v2: Nữ × NOI_THANH
 - Impact ratio ô đó: 0.72
 - Ô bị loại vì dưới 2% và tỷ lệ duyệt của ô ở v1: Nữ × TINH_LAN_CAN, 1.9%, tỷ lệ duyệt 0.32
 - Khoảng tin cậy của ô thấp nhất ở v2 có đủ để kết luận bất lợi không, vì sao: chưa đủ. KTC 95% của ô là [0.45, 1.06], chứa 0.8, nên chưa đủ bằng chứng kết luận bất lợi, nhưng cũng không được báo là "đạt": cần thêm dữ liệu cho ô nữ ở nội thành và theo dõi ở lần kiểm định sau. Ở v1 ô thấp nhất là Nam × TINH_LAN_CAN, impact ratio 0.45, KTC [0.34, 0.57] nằm hẳn dưới 0.8; v2 đã gỡ được chênh này.
@@ -30,7 +30,7 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 ## 3 · Đường khiếu nại
 
 - Ở v1, nhóm khu vực phải thêm nhiều điểm nhất: TINH_LAN_CAN (132 hồ sơ bị từ chối)
-- Số điểm trung bình nhóm đó phải thêm: 13.42 điểm (NOI_THANH 8.33, NGOAI_THANH 8.21)
+- Số điểm trung bình nhóm đó phải thêm: 13.42
 - Ở v2 khoảng cách đó thay đổi thế nào, và vì sao vẫn còn dù v2 không dùng cột khu vực: Khoảng cách thu hẹp mạnh: ở v1 TINH_LAN_CAN phải thêm 13.42 điểm so với 8.21 của NGOAI_THANH (chênh 5.21 điểm); ở v2 là 9.94 so với 8.65 của NOI_THANH (chênh 1.29 điểm), 88 hồ sơ bị từ chối ở nhóm này. Phần còn lại không chứng minh mô hình dùng khu vực: bốn đặc trưng còn lại có phân bố gần như nhau ở ba khu vực (điểm bài kiểm tra trung bình 73.6, 73.6 và 73.0), nên chênh còn lại nhiều khả năng đến từ thành phần của nhóm 88 hồ sơ nhỏ và từ nhãn cũ vốn lệch (TINH_LAN_CAN chỉ được duyệt 0.38 so với 0.57), cần kiểm định lại khi có thêm dữ liệu.
 
 ## 4 · Thiếu nhân khẩu học
