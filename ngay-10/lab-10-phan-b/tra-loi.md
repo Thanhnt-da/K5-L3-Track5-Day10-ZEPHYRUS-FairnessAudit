@@ -41,8 +41,14 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 ## 5 · Fairness theatre
 
-- Các đoạn có lỗi (số, cách nhau dấu phẩy): …
-- Lý do ngắn cho từng đoạn: …
+- Các đoạn có lỗi (số, cách nhau dấu phẩy): 2, 4, 5, 7, 9, 11
+- Lý do ngắn cho từng đoạn:
+  - **Đoạn 2.** Tỷ số 0,94 chỉ mô tả chênh lệch tỷ lệ duyệt theo giới trong mẫu. Vượt ngưỡng 4/5 chưa đủ để kết luận chung về tác động bất lợi hay bỏ qua các thuộc tính khác.
+  - **Đoạn 4.** Báo cáo lược nhóm nhỏ mà không công bố nhóm nào bị loại, kích thước nhóm hay tiêu chí loại. Người đọc không đánh giá được phạm vi của các kết quả công bố và có thể bỏ sót nhóm chịu bất lợi.
+  - **Đoạn 5.** Nhà cung cấp tối ưu ngưỡng trên chính tập dùng để báo cáo kết quả. Chỉ số có thể lạc quan vì ngưỡng được chọn để khớp với mẫu này. Cần đánh giá lại trên tập độc lập.
+  - **Đoạn 7.** Giới tính suy từ tên cho 31% hồ sơ có thể bị phân loại sai khác nhau giữa các nhóm. Độ chính xác chung 96% chưa cho thấy sai số theo nhóm hoặc kết quả nhạy thế nào với các hồ sơ thiếu thông tin.
+  - **Đoạn 9.** Các đầu vào còn lại có thể mang tín hiệu giới tính hoặc khu vực. Cần đo tỷ lệ duyệt và sai số theo nhóm trên kết quả thực tế để đánh giá mô hình.
+  - **Đoạn 11.** Nhà cung cấp tính năm thước đo rồi chọn chỉ công bố thước đo cho kết quả đẹp nhất. Chỉ số chính cần được chọn trước theo tác hại cần kiểm soát và các kết quả liên quan cần được công bố cùng nhau.
 
 ## 6 · Kiểm định LLM
 
