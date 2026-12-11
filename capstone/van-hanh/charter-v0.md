@@ -102,12 +102,8 @@
 
 ## Công bằng và minh bạch của mô hình
 
-Điền ở Ngày 10.
-
-> Thay dòng "Điền ở Ngày 10." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Chỉ số công bằng chính và ngưỡng cho hệ thống ra quyết định về người (tuyển dụng, thưởng, khóa tài khoản), và vì sao: <...>
-> - Thuộc tính được đo công bằng, và dữ liệu để đo được giữ ở đâu, ai được xem: <...>
-> - Ai chạy kiểm định công bằng, bao lâu một lần, kết quả gửi cho ai: <link ngay-10/kiem-dinh.md>
-> - Thư từ chối và kênh khiếu nại: ai viết, ai trả lời, trong bao lâu: <...>
-> - Model card: ai sở hữu, cập nhật khi nào: <link capstone/khung-ai/model-card.md>
+- Chỉ số công bằng chính và ngưỡng: tỷ số tỷ lệ duyệt (DI) ≥ 0.80 theo quy tắc bốn phần năm cho mọi hệ thống ra quyết định về người (tuyển dụng như DriverFast A10, thưởng, khóa tài khoản), theo dõi thêm chênh TPR (EO) và báo Ủy ban khi trên 0.10. Lý do: nhãn huấn luyện thường là quyết định cũ của con người nên EO, PP đo theo nhãn có thể lặp lại thiên lệch cũ; DI đo trên kết quả, không dựa vào nhãn. Hệ thống nào chọn chỉ số khác phải ghi lý do trong model card trước khi xem số.
+- Thuộc tính được đo công bằng: giới tính, nhóm tuổi (dưới 50 / từ 50), khu vực sống (NOI_THANH, NGOAI_THANH, TINH_LAN_CAN); ghi n cạnh mọi tỷ lệ, nhóm dưới 50 người kết luận dè dặt. Dữ liệu này chỉ dùng để đo, không đưa vào mô hình; giữ ở vùng dữ liệu kiểm định tách khỏi dữ liệu huấn luyện, chỉ Nhóm Kiểm định mô hình và DPO được xem, mọi truy cập ghi nhật ký.
+- Kiểm định công bằng: Nhóm Kiểm định mô hình (tuyến 2, báo cáo cho Giám đốc Rủi ro, không báo cáo cho CTO) chạy trước mỗi phiên bản mới, khi đổi đặc trưng hay dữ liệu, và theo hạn thẩm định lại trong sổ đăng ký (A10: 2027-09); kết quả gửi chủ hệ thống và Ủy ban Quản trị AI. Kiểm định DriverFast lần đầu: `ngay-10/kiem-dinh.md`.
+- Thư từ chối và kênh khiếu nại: Phòng Tuyển dụng tài xế viết thư từ giải thích của mô hình bằng lời thường, không số, không nhắc thuộc tính nhạy cảm, nêu việc ứng viên tự làm được để được duyệt; nhân viên tuyển dụng quyết định cuối. Khiếu nại do Trưởng phòng Tuyển dụng tài xế trả lời, có người xem lại hồ sơ, trong 10 ngày làm việc (mức nhóm đề xuất, Pháp chế xác nhận).
+- Model card: Trưởng phòng Tuyển dụng tài xế sở hữu, Nhóm Kiểm định mô hình cập nhật số sau mỗi lần huấn luyện lại hay kiểm định; bản cho ứng viên công bố cùng thư từ chối. `capstone/khung-ai/model-card.md`.
