@@ -21,11 +21,13 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Biến đại diện | | | |
-| Chu trình 2 · Đo công bằng | | | |
-| Chu trình 3 · Thư từ chối | | | |
-| Lab 10 | | | |
-| Checkpoint 2 · người trình bày nếu được gọi | | | |
+| Chu trình 1 · Biến đại diện | @hann1holic | @aialphaproduct | @dungtran16042003-afk |
+| Chu trình 2 · Đo công bằng | @aialphaproduct | @dungtran16042003-afk | @hann1holic |
+| Chu trình 3 · Thư từ chối | @dungtran16042003-afk | @hann1holic | @aialphaproduct |
+| Lab 10 | @aialphaproduct | @hann1holic | @thanhnt-da |
+| Checkpoint 2 · người trình bày nếu được gọi | @thanhnt-da | @aialphaproduct | @hann1holic · trình bày: @thanhnt-da |
+
+Ở ba chu trình, @thanhnt-da là người thứ tư: soát bài và giữ giờ. Lab 10 Phần B chia theo issue (#8–#11), xem cột Phân công.
 
 ## INDIVIDUAL
 
