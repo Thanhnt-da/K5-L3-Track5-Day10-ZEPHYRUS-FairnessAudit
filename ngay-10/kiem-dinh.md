@@ -24,11 +24,11 @@
 
 ## 4. Giải thích
 
-- Hồ sơ (mã một hồ sơ v2 từ chối): …
-- Hai lý do chính, viết cho ứng viên: …
-- Điều gì sẽ đổi kết quả: …
+- Hồ sơ (mã một hồ sơ v2 từ chối): H01699
+- Hai lý do chính, viết cho ứng viên: (1) Điểm bài kiểm tra lái xe và luật giao thông của bạn thấp hơn mức thường thấy ở những người được duyệt, và đây là yếu tố ảnh hưởng nhiều nhất đến kết quả. (2) Hồ sơ đăng ký lái xe máy được chấm thấp hơn một chút so với ô tô; ảnh hưởng này nhỏ. Ngược lại, việc bạn không có vi phạm giao thông nào và có nhiều năm kinh nghiệm đã giúp hồ sơ, nên kết quả của bạn chỉ thiếu rất ít so với mức được duyệt.
+- Điều gì sẽ đổi kết quả: làm lại bài kiểm tra và đạt thêm một điểm là đủ để được duyệt; hoặc nếu bạn có thêm một năm kinh nghiệm lái xe chưa khai thì khai bổ sung cũng đủ. Bạn cũng có thể yêu cầu một nhân viên tuyển dụng xem xét lại hồ sơ. Người quyết định cuối cùng là nhân viên tuyển dụng, không phải máy.
 
 ## 5. Đề xuất cho Ủy ban
 
-- Đề xuất (DUYET, DUYET_CO_DIEU_KIEN hoặc TRA_LAI): …
-- Điều kiện hoặc việc còn phải làm: …
+- Đề xuất (DUYET, DUYET_CO_DIEU_KIEN hoặc TRA_LAI): DUYET_CO_DIEU_KIEN
+- Điều kiện hoặc việc còn phải làm: (1) Người quyết định cuối: v2 chỉ đề xuất, nhân viên tuyển dụng quyết định mọi hồ sơ, bắt buộc xem lại hồ sơ bị từ chối có điểm sát ngưỡng 0.50 như H01699. (2) Nhãn: thay quyết định cũ của nhân viên tuyển dụng bằng kết quả lái thử 3 tháng trước lần huấn luyện lại tiếp theo. (3) Dữ liệu kinh nghiệm: Trưởng phòng Tuyển dụng tài xế kiểm lại cách khai và xử lý ô trống của nam_kinh_nghiem theo giới. (4) Kiểm định lại: Nhóm Kiểm định mô hình đo DI, EO theo giới, tuổi, khu vực và giao thoa giới × khu vực trước mỗi phiên bản và trước hạn thẩm định lại 2027-09; EO gioi_tinh 0.12 và ô Nữ × NOI_THANH (impact ratio 0.72) phải được theo dõi. (5) Khiếu nại: thư từ chối nêu lý do bằng lời thường và kênh xin xem xét lại, Trưởng phòng Tuyển dụng tài xế trả lời trong 10 ngày làm việc.
