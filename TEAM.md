@@ -10,10 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub           | Họ và tên           | MSSV        | Phân công |
 | --: | -------------------- | ------------------- | ----------- | --------- |
-|   1 | hann1holic           | Lê Huy Anh          | 2A202603786 |           |
-|   2 | aialphaproduct       | Lưu Thanh Mỹ        | 2A202603532 |           |
-|   3 | thanhnt-da           | Nguyễn Trường Thành | 2A202603512 |           |
-|   4 | dungtran16042003-afk | Nguyễn Tấn Dũng     | 2A202603734 |           |
+|   1 | hann1holic           | Lê Huy Anh          | 2A202603786 | Chu trình 1 · Biến đại diện (#2); Phần A Bước 4 + 6 · Giải thích, `lab-10.md` (#6); Phần B Mục 5 · Fairness theatre (#10) |
+|   2 | aialphaproduct       | Lưu Thanh Mỹ        | 2A202603532 | Chu trình 2 · Tính tay (#3); Phần A Bước 5 · Model card, đề xuất cho Ủy ban (#7); Phần B Mục 0–2 · Thẻ vai, giao thoa, Rashomon (#8) |
+|   3 | thanhnt-da           | Nguyễn Trường Thành | 2A202603512 | Chuẩn bị, chép bản Ngày 9 (#1); Phần A Bước 1–3 · Mô hình gốc, chọn chỉ số, giảm thiểu v2 (#5); Checkpoint 2 · phiếu tự kiểm, soát chéo A10, Charter, push cuối (#12) |
+|   4 | dungtran16042003-afk | Nguyễn Tấn Dũng     | 2A202603734 | Chu trình 3 · Thư từ chối (#4); Phần B Mục 3–4 · Khiếu nại, thiếu nhân khẩu (#9); Phần B Mục 6 · Kiểm định LLM (#11) |
 
 ## Vai trong ba chu trình và Lab 10
 
