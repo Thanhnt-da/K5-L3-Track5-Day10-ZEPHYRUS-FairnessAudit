@@ -39,8 +39,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Điều học được:
 ### @thanhnt-da
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: chạy Lab 10 Phần A bước 1–3: huấn luyện v1, thấy khu_vuc có DI 0.47 (TINH_LAN_CAN n=192 chỉ được duyệt 0.29); chọn DI ≥ 0.80 làm chỉ số chính; bỏ gioi_tinh, tuoi, hon_nhan, khu_vuc, thiet_bi để ra v2 với mọi thuộc tính DI ≥ 0.91 (`ngay-10/kiem-dinh.md` mục 1–3). Chép bản Ngày 9 và gom các mục Charter Ngày 2–8 từ fork từng ngày, điền mục Ngày 10 của Charter và phiếu Checkpoint 2.
+- Điều học được: sửa được một chỉ số không có nghĩa là mô hình đã công bằng. Bỏ biến làm DI khu_vuc tăng từ 0.47 lên 0.99, nhưng PP theo khu vực xấu đi từ 0.01 lên 0.21 và EO theo tuổi từ 0.03 lên 0.16, vì nhãn là quyết định cũ của nhân viên tuyển dụng. Phải chọn chỉ số trước khi xem số và ghi cả chỉ số xấu đi.
 ### @aialphaproduct
 
 - Việc đã làm:
