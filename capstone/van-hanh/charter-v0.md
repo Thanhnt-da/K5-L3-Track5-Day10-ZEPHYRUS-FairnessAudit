@@ -93,16 +93,12 @@
 
 ## Bộ máy quản trị AI
 
-Điền ở Ngày 9.
-
-> Thay dòng "Điền ở Ngày 9." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Ủy ban Quản trị AI: ai chủ trì, thành viên, nhịp họp, và cách nối với Hội đồng quản trị dữ liệu (Ngày 2): <...>
-> - Ba tuyến cho AI: ai ở tuyến 1, 2, 3, và người kiểm định báo cáo cho ai: <link ngay-09/ba-tuyen.csv>
-> - Chính sách AI (bản phác thảo) và ba sử dụng bị cấm quan trọng nhất: <link capstone/khung-ai/chinh-sach-ai.md>
-> - Sổ đăng ký AI: số hệ thống theo từng cấp nội bộ, ai giữ sổ, nhịp cập nhật: <link capstone/khung-ai/so-dang-ky-ai.csv>
-> - Quy trình tiếp nhận: cấp nào ai phê duyệt, cần bằng chứng gì: <...>
-> - Hệ thống sẽ làm đánh giá tác động trước Checkpoint 2, và phần nào dùng lại từ DPIA Ngày 6: <link capstone/khung-ai/danh-gia-tac-dong.md>
+- Ủy ban Quản trị AI: Giám đốc Rủi ro (CRO) chủ trì; thành viên gồm Pháp chế, DPO, Giám đốc Công nghệ, Giám đốc Vận hành, Giám đốc Chăm sóc khách hàng, Trưởng phòng Tuyển dụng tài xế; họp hàng tháng. Nối với Hội đồng quản trị dữ liệu: dùng chung danh mục hệ thống (A01–A11), cùng lịch thẩm định lại, và Giám đốc Rủi ro tham dự cả hai ủy ban.
+- Ba tuyến cho AI: Tuyến 1 — chủ hệ thống nghiệp vụ (Giám đốc Vận hành, Giám đốc Sản phẩm, Trưởng phòng Tuyển dụng) sở hữu rủi ro; Tuyến 2 — Phòng Rủi ro AI, Nhóm Kiểm định mô hình, DPO thách thức và giám sát (Nhóm Kiểm định báo cáo cho CRO, không báo cáo cho CTO); Tuyến 3 — Kiểm toán nội bộ báo cáo Ủy ban Kiểm toán thuộc HĐQT. Chi tiết tại `ngay-09/ba-tuyen.csv`.
+- Chính sách AI (bản phác thảo): sử dụng bị cấm có hai nhóm. Mức sàn theo CM1–CM5 dùng ở bước sàng lọc tiếp nhận (như suy luận cảm xúc từ giọng nói hay khuôn mặt, biến thay thế cho dân tộc hay quốc tịch, dữ liệu hành vi ngoài nền tảng). Ba mục CaseCo cấm thêm từ chu trình 2: (1) không dùng GPS của tài xế khi ngoại tuyến làm biến cho mô hình về thưởng, kỷ luật hay tuyển dụng, (2) không để điểm mô hình tự động trừ hay giữ thu nhập tài xế khi chưa có người xem lại và kênh khiếu nại, (3) không để chatbot tự đóng hay từ chối khiếu nại về an toàn. Chi tiết tại `capstone/khung-ai/chinh-sach-ai.md` (mục 6) và `ngay-09/cam-su-dung.md`.
+- Sổ đăng ký AI: 7 hệ thống — 3 cấp 2 (A01, A03, A06), 4 cấp 3 (A05, A08, A10, A11), chưa có hệ thống cấp 1; ba hệ thống cấp 3 đang chạy (A05, A08, A11) chưa kiểm định độc lập, kế hoạch và hạn ở mục 8 của chính sách AI; Phòng Rủi ro AI giữ sổ; cập nhật mỗi khi có hệ thống mới hoặc thay đổi trạng thái. Chi tiết tại `capstone/khung-ai/so-dang-ky-ai.csv`.
+- Quy trình tiếp nhận: Cấp 1 — chủ hệ thống tự phê duyệt với phiếu tiếp nhận và tự đánh giá rủi ro; Cấp 2 — Trưởng phòng Rủi ro AI (và DPO nếu có dữ liệu cá nhân) phê duyệt với thêm DPIA và đánh giá nhà cung cấp nếu bên thứ ba; Cấp 3 — Ủy ban Quản trị AI phê duyệt sau báo cáo kiểm định độc lập, đánh giá tác động AI, kế hoạch giám sát và ý kiến Pháp chế.
+- Hệ thống làm đánh giá tác động trước Checkpoint 2: A11 FaceCheck (cấp 3 theo R3b, R3c) — xử lý dữ liệu sinh trắc mỗi đầu ca, một lần so khớp sai có thể làm tài xế mất thu nhập ngay, và production đang chạy bản SDK khác bản ghi trong sổ; phần luồng dữ liệu và biện pháp bảo vệ dùng lại từ DPIA Ngày 6 của FaceCheck. BonusFit (T1) đã có đánh giá tác động riêng ở Lab 9 (`ngay-09/danh-gia-tac-dong.md`). Chi tiết tại `capstone/khung-ai/danh-gia-tac-dong.md`.
 
 ## Công bằng và minh bạch của mô hình
 
