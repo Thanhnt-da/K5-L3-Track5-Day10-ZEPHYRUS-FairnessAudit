@@ -35,8 +35,9 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @hann1holic
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: điền loại đại diện, quyết định và lý do cho 10 đặc trưng F01–F10. Chạy bộ kiểm tra bảng biến đại diện và ghi lý do cho sáu đoạn có lỗi trong báo cáo HireRank ở mục 5 Phần B (#2, #10, PR #13).
+- Điều học được: tên đệm có Cramér’s V với giới tính bằng 1,00 trong dữ liệu bài lab, nên mô hình vẫn có thể nhận tín hiệu giới tính qua tên đệm sau khi bỏ cột giới tính. Khi đọc báo cáo, cần xem nhóm nào bị lược và chỉ số chính được chọn lúc nào để đánh giá kết luận về công bằng.
+
 ### @thanhnt-da
 
 - Việc đã làm: chạy Lab 10 Phần A bước 1–3: huấn luyện v1, thấy khu_vuc có DI 0.47 (TINH_LAN_CAN n=192 chỉ được duyệt 0.29); chọn DI ≥ 0.80 làm chỉ số chính; bỏ gioi_tinh, tuoi, hon_nhan, khu_vuc, thiet_bi để ra v2 với mọi thuộc tính DI ≥ 0.91 (`ngay-10/kiem-dinh.md` mục 1–3). Chép bản Ngày 9 và gom các mục Charter Ngày 2–8 từ fork từng ngày, điền mục Ngày 10 của Charter và phiếu Checkpoint 2.
