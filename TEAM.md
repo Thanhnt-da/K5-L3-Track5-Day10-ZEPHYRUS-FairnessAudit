@@ -47,6 +47,6 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Điều học được:
 ### @dungtran16042003-afk
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: viết thư từ chối cho hồ sơ H01232 (`ngay-10/thu-tu-choi.md`): hai lý do bằng lời thường, không số, không nhắc nơi ở; lý do thật lớn nhất là khu vực sống (TINH_LAN_CAN, −0.84) nên ghi vào dòng cho Ủy ban. Chạy Phần B mục 3–4: đường khiếu nại (TINH_LAN_CAN phải thêm 13.42 điểm ở v1, còn 9.94 ở v2) và thiếu nhân khẩu học (DI nằm trong [0.82, 1.00]); mục 6: kiểm định LLM lọc CV (đổi danh tính lật 2/40 CV, gọi lại y hệt cũng lật 2/40 CV). Ghi vào `tra-loi.md` và đẩy các file `ket-qua/` tương ứng.
+- Điều học được: một con số công bằng đứng một mình dễ gây hiểu lầm. DI 0.94 trên người còn biết giới tính nghe như đạt, nhưng khi 15% hồ sơ bị giấu thì DI thật có thể từ 0.82 đến 1.00, nên phải báo cả khoảng. Với LLM, đổi danh tính lật bằng số CV với gọi lại y hệt (2/40 và 2/40) nghĩa là không có nhóm nào bị ghét, nhưng quyết định với từng người vẫn tùy tiện, nên vẫn cần người xem xét lại.
 
